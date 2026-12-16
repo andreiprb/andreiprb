@@ -1,5 +1,8 @@
 Some interesting links:
 - [MIT 6.034 AI, Fall 2010, Patrick Winston, 16. Support Vector Machines](https://www.youtube.com/watch?v=_PwhiWxHK8o)
+- [Stanford CS229, Autumn 2018, Andrew Ng, 6. Support Vector Machines](https://www.youtube.com/watch?v=lDwow4aOrtg&t=2780s)
+- [Tübingen Statistical Machine Learning, Summer 2020, Ulrike von Luxburg, 18. Kernels](https://www.youtube.com/watch?v=ABOEE3ThPGQ)
+- [Tübingen Statistical Machine Learning, Summer 2020, Ulrike von Luxburg, 19. RKHS](https://www.youtube.com/watch?v=EoM_DF3VAO8)
 - [Cornell CS4780, Spring 2017, Kilian Weinberger, 26. Gaussian Processes](https://www.youtube.com/watch?v=R-NUdqxKjos)
 - [Cornell CS4780, Spring 2017, Kilian Weinberger, 27. Gaussian Processes (contd.)](https://www.youtube.com/watch?v=BzHJ57QCdVo)
 - [CIRM Bayesian Statistics and Algorithms, Spring 2016, Simon Barthelmé, Expectation Propagation](https://www.youtube.com/watch?v=0tomU1q3AdY)
