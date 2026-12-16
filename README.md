@@ -1,5 +1,3 @@
-# andreiprb
-
 Some interesting links:
 - [MIT 6.034 AI, Fall 2010, Patrick Winston, 16. Support Vector Machines](https://www.youtube.com/watch?v=_PwhiWxHK8o)
 - [Cornell CS4780, Spring 2017, Kilian Weinberger, 26. Gaussian Processes](https://www.youtube.com/watch?v=R-NUdqxKjos)
